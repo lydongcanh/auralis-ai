@@ -6,8 +6,12 @@ authors = [
     {name = "Ted Ly",email = "lydongcanh@gmail.com"}
 ]
 readme = "README.md"
-requires-python = ">=3.13"
+requires-python = ">=3.13,<4.0"
 dependencies = [
+    "pydantic (>=2.12.4,<3.0.0)",
+    "python-dotenv (>=1.2.1,<2.0.0)",
+    "llama-index-llms-groq (>=0.4.1,<0.5.0)",
+    "llama-index (>=0.14.8,<0.15.0)"
 ]
 
 [tool.poetry]
